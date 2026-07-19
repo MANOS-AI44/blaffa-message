@@ -2,7 +2,7 @@
   "name": "Blaffa Message",
   "short_name": "Blaffa",
   "description": "Messagerie clients unifiée — WhatsApp et Telegram",
-  "start_url": "/functions/v1/app/",
+  "start_url": "/blaffa-message/",
   "display": "standalone",
   "background_color": "#0b3d2e",
   "theme_color": "#0b3d2e",
